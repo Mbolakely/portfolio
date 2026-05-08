@@ -1,0 +1,37 @@
+.experience {
+  background: var(--bg-secondary);
+  padding: var(--section-py) 1.5rem;
+}
+
+.inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  margin-bottom: 3rem;
+  line-height: 1.1;
+
+  span:first-child {
+    display: block;
+  }
+}
+
+.accent {
+  color: var(--accent);
+}
+
+.timeline {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.item {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}

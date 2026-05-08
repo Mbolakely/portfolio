@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "My skills",
+    "projects": "My projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title_prefix": "FULLSTACK",
+    "title_accent": "DEVELOPER",
+    "intro": "I design robust, scalable web solutions, combining technical rigor and architectural performance to turn complex visions into digital realities.",
+    "cta_primary": "View my projects",
+    "cta_secondary": "Contact me",
+    "stats": {
+      "years_exp": "Years exp.",
+      "projects_delivered": "Projects delivered",
+      "technologies": "Technologies"
+    }
+  },
+  "about": {
+    "title_prefix": "ABOUT",
+    "title_accent": "ME",
+    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Bio to be filled in."
+  },
+  "skills": {
+    "title_prefix": "TECHNICAL",
+    "title_accent": "SKILLS",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "database": "Database",
+      "tools": "Tools"
+    }
+  },
+  "experience": {
+    "title_prefix": "EXPERIENCE &",
+    "title_accent": "EDUCATION"
+  },
+  "projects": {
+    "title_prefix": "MY",
+    "title_accent": "PROJECTS",
+    "filters": {
+      "all": "All",
+      "web": "Web",
+      "mobile": "Mobile",
+      "design": "Design"
+    }
+  },
+  "cta_banner": {
+    "title_line1": "READY TO BUILD",
+    "title_line2": "THE FUTURE?",
+    "button": "Get in touch"
+  },
+  "contact": {
+    "title_prefix": "LET'S STAY IN",
+    "title_accent": "TOUCH",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send"
+    },
+    "info": {
+      "phone": "Phone",
+      "email": "Email",
+      "address": "Address"
+    }
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  }
+}

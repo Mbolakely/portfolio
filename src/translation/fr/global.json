@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "skills": "Mes skills",
+    "projects": "Mes projets",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title_prefix": "DÉVELOPPEUSE",
+    "title_accent": "FULLSTACK",
+    "intro": "Je conçois des solutions web robustes et évolutives, alliant rigueur technique et performance architecturale pour transformer des visions complexes en réalités numériques.",
+    "cta_primary": "Voir mes projets",
+    "cta_secondary": "Me contacter",
+    "stats": {
+      "years_exp": "Années d'exp",
+      "projects_delivered": "Projets livrés",
+      "technologies": "Technologies"
+    }
+  },
+  "about": {
+    "title_prefix": "À PROPOS DE",
+    "title_accent": "MOI",
+    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Présentation à compléter."
+  },
+  "skills": {
+    "title_prefix": "COMPÉTENCES",
+    "title_accent": "TECHNIQUES",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "database": "Base de données",
+      "tools": "Outils"
+    }
+  },
+  "experience": {
+    "title_prefix": "EXPÉRIENCE &",
+    "title_accent": "EDUCATION"
+  },
+  "projects": {
+    "title_prefix": "MES",
+    "title_accent": "PROJETS",
+    "filters": {
+      "all": "Tous",
+      "web": "Web",
+      "mobile": "Mobile",
+      "design": "Design"
+    }
+  },
+  "cta_banner": {
+    "title_line1": "READY TO BUILD",
+    "title_line2": "THE FUTURE?",
+    "button": "Get in touch"
+  },
+  "contact": {
+    "title_prefix": "RESTONS EN",
+    "title_accent": "CONTACT",
+    "form": {
+      "name": "Nom",
+      "email": "Email",
+      "subject": "Sujet",
+      "message": "Message",
+      "submit": "Envoyer"
+    },
+    "info": {
+      "phone": "Téléphone",
+      "email": "Email",
+      "address": "Adresse"
+    }
+  },
+  "footer": {
+    "rights": "Tous droits réservés."
+  }
+}

@@ -1,0 +1,23 @@
+.switcher {
+  display: inline-flex;
+  gap: 0.25rem;
+  align-items: center;
+}
+
+.btn {
+  padding: 0.35rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  border-radius: var(--radius-sm);
+  transition: color 0.15s ease;
+
+  &:hover {
+    color: var(--text-primary);
+  }
+}
+
+.active {
+  color: var(--accent);
+}
