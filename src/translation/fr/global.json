@@ -97,11 +97,43 @@
   "projects": {
     "title_prefix": "MES",
     "title_accent": "PROJETS",
+    "subtitle": "Une sélection de produits numériques conçus avec rigueur technique et passion créative.",
     "filters": {
       "all": "Tous",
-      "web": "Web",
-      "mobile": "Mobile",
-      "design": "Design"
+      "frontend": "Frontend",
+      "fullstack": "Fullstack",
+      "design": "Design",
+      "web3": "Web3"
+    },
+    "actions": {
+      "view_live": "Voir le live",
+      "source_code": "Code source"
+    },
+    "items": {
+      "quantum_dashboard": {
+        "title": "Quantum Dashboard",
+        "description": "Suite enterprise de visualisation de données en temps réel pour le monitoring d'infrastructures globales."
+      },
+      "nexus_ecommerce": {
+        "title": "Nexus E-Commerce",
+        "description": "Moteur retail haute performance avec filtrage dynamique de produits et tunnel de checkout fluide."
+      },
+      "cipher_vault": {
+        "title": "Cipher Vault",
+        "description": "Système de gestion d'identifiants ultra-sécurisé utilisant le chiffrement zero-knowledge."
+      },
+      "apex_analytics": {
+        "title": "Apex Analytics",
+        "description": "Moteur prédictif de modélisation comportementale pour le trading haute fréquence et la finance."
+      },
+      "volt_messenger": {
+        "title": "Volt Messenger",
+        "description": "Plateforme de communication chiffrée temps réel orientée faible latence et messages éphémères."
+      },
+      "orbit_portal": {
+        "title": "Orbit Portal",
+        "description": "Contrôleur d'infrastructure cloud permettant le déploiement d'architectures microservices complexes."
+      }
     }
   },
   "cta_banner": {

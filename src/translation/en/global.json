@@ -97,11 +97,43 @@
   "projects": {
     "title_prefix": "MY",
     "title_accent": "PROJECTS",
+    "subtitle": "A curated selection of digital products built with technical precision and creative passion.",
     "filters": {
       "all": "All",
-      "web": "Web",
-      "mobile": "Mobile",
-      "design": "Design"
+      "frontend": "Frontend",
+      "fullstack": "Fullstack",
+      "design": "Design",
+      "web3": "Web3"
+    },
+    "actions": {
+      "view_live": "View live",
+      "source_code": "Source code"
+    },
+    "items": {
+      "quantum_dashboard": {
+        "title": "Quantum Dashboard",
+        "description": "Enterprise-level real-time data visualization suite for monitoring global infrastructure performance."
+      },
+      "nexus_ecommerce": {
+        "title": "Nexus E-Commerce",
+        "description": "High-performance retail engine featuring dynamic product filtering and seamless checkout."
+      },
+      "cipher_vault": {
+        "title": "Cipher Vault",
+        "description": "Ultra-secure credential management system utilizing zero-knowledge encryption."
+      },
+      "apex_analytics": {
+        "title": "Apex Analytics",
+        "description": "Predictive behavior modeling engine designed for high-frequency trading platforms and financial analytics."
+      },
+      "volt_messenger": {
+        "title": "Volt Messenger",
+        "description": "Real-time encrypted communication platform focused on low-latency and ephemeral messaging."
+      },
+      "orbit_portal": {
+        "title": "Orbit Portal",
+        "description": "Cloud infrastructure controller enabling teams to deploy complex microservices architectures."
+      }
     }
   },
   "cta_banner": {
