@@ -147,20 +147,25 @@
   "contact": {
     "title_prefix": "LET'S STAY IN",
     "title_accent": "TOUCH",
+    "subtitle": "Got a project in mind? Let's build something exceptional together. I'm currently available for freelance and full-time positions.",
     "form": {
-      "name": "Name",
-      "email": "Email",
-      "subject": "Subject",
-      "message": "Message",
-      "submit": "Send"
+      "full_name_label": "Full name",
+      "full_name_placeholder": "Your name",
+      "email_label": "Email address",
+      "email_placeholder": "email@example.com",
+      "message_label": "Message",
+      "message_placeholder": "Your message here...",
+      "submit": "Send message"
     },
     "info": {
-      "phone": "Phone",
-      "email": "Email",
-      "address": "Address"
+      "email_label": "Email",
+      "phone_label": "Phone",
+      "location_label": "Location",
+      "socials_label": "Socials"
     }
   },
   "footer": {
-    "rights": "All rights reserved."
+    "signature": "Built with passion",
+    "back_to_top": "Back to top"
   }
 }
