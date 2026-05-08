@@ -137,9 +137,12 @@
     }
   },
   "cta_banner": {
-    "title_line1": "READY TO BUILD",
-    "title_line2": "THE FUTURE?",
-    "button": "Get in touch"
+    "title_line1": "Ready to build",
+    "title_line2": "the future?",
+    "cta": "Collaborons",
+    "email": "M'écrire",
+    "linkedin": "LinkedIn",
+    "github": "GitHub"
   },
   "contact": {
     "title_prefix": "RESTONS EN",
