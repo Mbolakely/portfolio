@@ -1,14 +1,16 @@
 'use client';
 
 import { useTranslation } from 'react-i18next';
+import { useScrolled } from '@/hooks/useScrolled';
 import LangSwitcher from '../LangSwitcher';
 import styles from './index.module.scss';
 
 export default function HeaderPortfolio() {
   const { t } = useTranslation();
+  const scrolled = useScrolled();
 
   return (
-    <header className={styles.header}>
+    <header className={`${styles.header} ${scrolled ? styles.scrolled : ''}`}>
       <div className={styles.inner}>
         <a href="#home" className={styles.logo}>
           <span className={styles.badge} aria-hidden>
