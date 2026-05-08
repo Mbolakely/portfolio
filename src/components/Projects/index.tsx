@@ -5,6 +5,8 @@ import { useTranslation } from 'react-i18next';
 import { useInView } from '@/hooks/useInView';
 import styles from './index.module.scss';
 
+const SHOW_SOURCE_CODE = false;
+
 const FILTERS = ['all', 'frontend', 'fullstack', 'design', 'web3'] as const;
 type Filter = (typeof FILTERS)[number];
 type ProjectCategory = Exclude<Filter, 'all'>;
@@ -142,14 +144,16 @@ export default function Projects() {
                   >
                     {t('projects.actions.view_live')}
                   </a>
-                  <a
-                    href={project.sourceUrl}
-                    className={styles.secondaryBtn}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {t('projects.actions.source_code')}
-                  </a>
+                  {SHOW_SOURCE_CODE && (
+                    <a
+                      href={project.sourceUrl}
+                      className={styles.secondaryBtn}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {t('projects.actions.source_code')}
+                    </a>
+                  )}
                 </div>
               </div>
             </article>
