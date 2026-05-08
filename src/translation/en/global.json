@@ -21,7 +21,13 @@
   "about": {
     "title_prefix": "ABOUT",
     "title_accent": "ME",
-    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Bio to be filled in."
+    "body_first": "From my first 'Hello World' in a high school computer lab to architecting distributed systems for global enterprises, my journey has been a relentless pursuit of <em>clean code</em> and <em>exceptional design</em>.",
+    "body_second": "I specialize in building applications that are not just functional, but performant and maintainable. My approach combines the structural integrity of backend architecture with the fluidity of modern frontend frameworks. I believe that every line of code should serve a purpose and every pixel should have a reason for being there.",
+    "stats": {
+      "projects_completed": "Projects completed",
+      "commits_made": "Commits made",
+      "open_source_contribs": "Open source contribs"
+    }
   },
   "skills": {
     "title_prefix": "TECHNICAL",

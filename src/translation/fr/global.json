@@ -21,7 +21,13 @@
   "about": {
     "title_prefix": "À PROPOS DE",
     "title_accent": "MOI",
-    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Présentation à compléter."
+    "body_first": "Depuis mon premier 'Hello World' dans une salle informatique au lycée jusqu'à l'architecture de systèmes distribués pour des entreprises internationales, mon parcours est une quête constante de <em>code propre</em> et de <em>design exceptionnel</em>.",
+    "body_second": "Je suis spécialisée dans la création d'applications qui ne sont pas seulement fonctionnelles, mais aussi performantes et maintenables. Mon approche combine la rigueur structurelle de l'architecture backend avec la fluidité des frameworks frontend modernes. Je crois que chaque ligne de code doit servir un objectif et que chaque pixel doit avoir une raison d'être.",
+    "stats": {
+      "projects_completed": "Projets terminés",
+      "commits_made": "Commits effectués",
+      "open_source_contribs": "Contribs open source"
+    }
   },
   "skills": {
     "title_prefix": "COMPÉTENCES",
