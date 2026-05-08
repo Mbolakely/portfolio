@@ -32,11 +32,12 @@
   "skills": {
     "title_prefix": "TECHNICAL",
     "title_accent": "SKILLS",
+    "subtitle": "A comprehensive view of my tech stack and toolbelt",
     "categories": {
+      "design": "Design",
       "frontend": "Frontend",
       "backend": "Backend",
-      "database": "Database",
-      "tools": "Tools"
+      "cloud_devops": "Cloud & DevOps"
     }
   },
   "experience": {

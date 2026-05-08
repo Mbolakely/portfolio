@@ -32,11 +32,12 @@
   "skills": {
     "title_prefix": "COMPÉTENCES",
     "title_accent": "TECHNIQUES",
+    "subtitle": "Une vue d'ensemble de ma stack et de mes outils",
     "categories": {
+      "design": "Design",
       "frontend": "Frontend",
       "backend": "Backend",
-      "database": "Base de données",
-      "tools": "Outils"
+      "cloud_devops": "Cloud & DevOps"
     }
   },
   "experience": {
