@@ -1,9 +1,11 @@
 'use client';
 
-import { FormEvent } from 'react';
+import { FormEvent, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { useInView } from '@/hooks/useInView';
 import styles from './index.module.scss';
+
+type SubmitStatus = 'idle' | 'loading' | 'success' | 'error';
 
 const CONTACT = {
   email: 'mbolatianarakoto02@gmail.com',
@@ -46,9 +48,35 @@ const ArrowRightIcon = (
 export default function Contact() {
   const { t } = useTranslation();
   const { ref, inView } = useInView<HTMLElement>();
+  const [status, setStatus] = useState<SubmitStatus>('idle');
 
-  const onSubmit = (e: FormEvent<HTMLFormElement>) => {
+  const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    if (status === 'loading') return;
+
+    const form = e.currentTarget;
+    const data = new FormData(form);
+    const payload = {
+      name: String(data.get('name') ?? ''),
+      email: String(data.get('email') ?? ''),
+      message: String(data.get('message') ?? ''),
+    };
+
+    setStatus('loading');
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      if (!res.ok) throw new Error(`${res.status}`);
+      setStatus('success');
+      form.reset();
+    } catch {
+      setStatus('error');
+    } finally {
+      window.setTimeout(() => setStatus('idle'), 6000);
+    }
   };
 
   return (
@@ -112,10 +140,31 @@ export default function Contact() {
               </div>
             </div>
 
-            <button type="submit" className={styles.submit}>
-              {t('contact.form.submit')}
-              {ArrowRightIcon}
+            <button
+              type="submit"
+              className={styles.submit}
+              disabled={status === 'loading'}
+            >
+              {status === 'loading' ? (
+                t('contact.form.sending')
+              ) : (
+                <>
+                  {t('contact.form.submit')}
+                  {ArrowRightIcon}
+                </>
+              )}
             </button>
+
+            {status === 'success' && (
+              <p className={`${styles.statusMsg} ${styles.statusSuccess}`} role="status">
+                {t('contact.form.success')}
+              </p>
+            )}
+            {status === 'error' && (
+              <p className={`${styles.statusMsg} ${styles.statusError}`} role="alert">
+                {t('contact.form.error')}
+              </p>
+            )}
           </form>
 
           <aside className={styles.info}>

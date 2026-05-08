@@ -133,12 +133,31 @@
   letter-spacing: 0.12em;
   text-transform: uppercase;
   border-radius: var(--radius-sm);
-  transition: background 0.18s ease, transform 0.18s ease;
+  transition: background 0.18s ease, transform 0.18s ease, opacity 0.18s ease;
 
-  &:hover {
+  &:hover:not(:disabled) {
     background: var(--accent-hover);
     transform: translateY(-1px);
   }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+  }
+}
+
+.statusMsg {
+  margin-top: 0.25rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.statusSuccess {
+  color: #4ade80;
+}
+
+.statusError {
+  color: var(--accent);
 }
 
 /* ---------- info ---------- */

@@ -155,7 +155,10 @@
       "email_placeholder": "email@example.com",
       "message_label": "Message",
       "message_placeholder": "Votre message ici...",
-      "submit": "Envoyer message"
+      "submit": "Envoyer message",
+      "sending": "Envoi en cours...",
+      "success": "Message envoyé ! Je vous répondrai rapidement.",
+      "error": "Une erreur est survenue. Réessayez plus tard."
     },
     "info": {
       "email_label": "Email",
