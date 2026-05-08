@@ -42,7 +42,57 @@
   },
   "experience": {
     "title_prefix": "EXPERIENCE &",
-    "title_accent": "EDUCATION"
+    "title_accent": "EDUCATION",
+    "entries": [
+      {
+        "period": "2024 - 2025",
+        "title": "Frontend Developer",
+        "subtitle": "LCom corporation • full remote, Fianarantsoa",
+        "points": [
+          "Architected and led the migration of a legacy monolithic platform to a modern microservices architecture using Node.js and AWS.",
+          "Improved application performance by 40% through optimized database indexing and strategic caching layers.",
+          "Mentored a team of 8 developers, implementing rigorous CI/CD practices and automated testing workflows."
+        ]
+      },
+      {
+        "period": "2024 - 2025",
+        "title": "Master's in Computer Science",
+        "subtitle": "École Nationale d'Informatique • Fianarantsoa",
+        "points": [
+          "Specialization in software architecture and distributed systems.",
+          "Research project on database optimization and high-performance computing.",
+          "Training in agile methodologies and DevOps practices."
+        ]
+      },
+      {
+        "period": "2021 - 2024",
+        "title": "Bachelor's in Computer Science",
+        "subtitle": "École Nationale d'Informatique • Fianarantsoa",
+        "points": [
+          "Fundamentals of algorithms, data structures and object-oriented programming.",
+          "Full-stack web development and relational database design.",
+          "Team projects on real applications deployed to production."
+        ]
+      },
+      {
+        "period": "2020 - 2021",
+        "title": "Baccalauréat série D",
+        "subtitle": "Lycée Saint Pierre Chanel • Ihosy",
+        "points": [
+          "Scientific track (Mathematics, Physics-Chemistry, Biology).",
+          "First programming project in Pascal and HTML/CSS.",
+          "Honors at the final examination."
+        ]
+      },
+      {
+        "period": "2019 - 2020",
+        "title": "Baccalauréat série A2",
+        "subtitle": "Lycée Luthérien • Tuléar",
+        "points": [
+          "Literary and linguistic track. Reoriented to sciences the following year."
+        ]
+      }
+    ]
   },
   "projects": {
     "title_prefix": "MY",

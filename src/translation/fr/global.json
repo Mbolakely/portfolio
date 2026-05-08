@@ -42,7 +42,57 @@
   },
   "experience": {
     "title_prefix": "EXPÉRIENCE &",
-    "title_accent": "EDUCATION"
+    "title_accent": "EDUCATION",
+    "entries": [
+      {
+        "period": "2024 - 2025",
+        "title": "Développeuse frontend",
+        "subtitle": "LCom corporation • full remote, Fianarantsoa",
+        "points": [
+          "Conception et conduite de la migration d'une plateforme monolithique legacy vers une architecture microservices moderne avec Node.js et AWS.",
+          "Amélioration des performances applicatives de 40% via l'optimisation de l'indexation des bases de données et des stratégies de cache.",
+          "Encadrement d'une équipe de 8 développeurs, mise en place de pratiques CI/CD rigoureuses et de workflows de tests automatisés."
+        ]
+      },
+      {
+        "period": "2024 - 2025",
+        "title": "Master en Informatique",
+        "subtitle": "École Nationale d'Informatique • Fianarantsoa",
+        "points": [
+          "Spécialisation en architecture logicielle et systèmes distribués.",
+          "Projet de recherche sur l'optimisation de bases de données et le calcul haute performance.",
+          "Formation aux méthodologies agiles et aux pratiques DevOps."
+        ]
+      },
+      {
+        "period": "2021 - 2024",
+        "title": "Licence en Informatique",
+        "subtitle": "École Nationale d'Informatique • Fianarantsoa",
+        "points": [
+          "Fondamentaux des algorithmes, structures de données et programmation orientée objet.",
+          "Développement web full-stack et conception de bases de données relationnelles.",
+          "Projets en équipe sur des applications réelles déployées en production."
+        ]
+      },
+      {
+        "period": "2020 - 2021",
+        "title": "Baccalauréat série D",
+        "subtitle": "Lycée Saint Pierre Chanel • Ihosy",
+        "points": [
+          "Spécialisation sciences expérimentales (Mathématiques, Physique-Chimie, SVT).",
+          "Premier projet de programmation en Pascal et HTML/CSS.",
+          "Mention obtenue à l'examen final."
+        ]
+      },
+      {
+        "period": "2019 - 2020",
+        "title": "Baccalauréat série A2",
+        "subtitle": "Lycée Luthérien • Tuléar",
+        "points": [
+          "Spécialisation littéraire et linguistique. Réorientation vers les sciences l'année suivante."
+        ]
+      }
+    ]
   },
   "projects": {
     "title_prefix": "MES",
